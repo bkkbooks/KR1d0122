@@ -1,0 +1,34 @@
+canonical_identifier: bkk:krp/KR1d0122/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR1d0122/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 集注喪服經傳一卷
+  identifiers:
+    krp: KR1d0122
+  tags:
+    kr-categories: KR1d
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR1d0122.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR1d0122_001-CHANT.yaml, hash: 'sha256:1733cb02ff48bcc5f5acca36531b93189c7465858cbae1755804bbb209d4c269'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR1d0122_001-CHANT.markers.yaml, hash: 'sha256:a86e862d4d88900ad06d0195339ae45d83589cb0643f5a1fc71cc85a092817a4'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR1d0122_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 323
+  label: 集注喪服經傳
+  type: section
+  level: 1
+hash: sha256:c66d97355e42a4650ce0079ee9b27e88c1320ea965359af74fdeec8dcc6c353b
