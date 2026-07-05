@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR1d0122_001.yaml, hash: 'sha256:3539f67dc7433c379e104393401e6e5fc0ab9bba359874a719bbfebcce56e907'}
+  - {seq: 1, filename: KR1d0122_001.yaml, hash: 'sha256:1733cb02ff48bcc5f5acca36531b93189c7465858cbae1755804bbb209d4c269'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1d0122_001.markers.yaml, hash: 'sha256:525bd37afd2120c15de9dda4909b3dfc2b22e9538c01ddc0427a57f4ed4c6b93'}
+  - {seq: 1, role: markers, filename: assets/KR1d0122_001.markers.yaml, hash: 'sha256:b3b1be6112098092d3952170883427ae8d6828d1521a64cc5ba8b425b17b0896'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 集注喪服經傳
   type: section
   level: 1
-hash: sha256:619660941979b73f78831bf0900009586cf1ac1bf3093b1aed42d5b9884dc870
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:755a04e2778918ef4740e91c7c288d03302ae45223351e615b3f3f269fa6f985
