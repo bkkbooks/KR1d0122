@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR1d0122/v1
 canonical_location: https://kanripo.org/bkk/KR1d0122/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 集注喪服經傳一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR1d0122_001.yaml, hash: 'sha256:1733cb02ff48bcc5f5acca36531b93189c7465858cbae1755804bbb209d4c269'}
+  - {seq: 1, filename: KR1d0122_001.yaml, hash: 'sha256:3539f67dc7433c379e104393401e6e5fc0ab9bba359874a719bbfebcce56e907'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1d0122_001.markers.yaml, hash: 'sha256:b3b1be6112098092d3952170883427ae8d6828d1521a64cc5ba8b425b17b0896'}
+  - {seq: 1, role: markers, filename: assets/KR1d0122_001.markers.yaml, hash: 'sha256:02b3b0a87e6dc8adcc86ded7e431391968194b619ce0a52512e703548b7043cc'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 集注喪服經傳
   type: section
   level: 1
-hash: sha256:755a04e2778918ef4740e91c7c288d03302ae45223351e615b3f3f269fa6f985
+hash: sha256:0b3d81a25f6c174ebac42602f254612c92b6f2ba3bc74d09857a99f2993ecae6
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
